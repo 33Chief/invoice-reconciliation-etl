@@ -1,0 +1,98 @@
+--- Q1. Did every row get accounted for in the ETL?
+ batch_id |    source     | rows_read | duplicates | rejected | inserted | updated | unchanged 
+----------+---------------+-----------+------------+----------+----------+---------+-----------
+ 2025-H1  | invoices      |      6302 |         62 |       15 |     6225 |       0 |         0
+ 2025-H1  | bank_payments |      5473 |         55 |        6 |     5412 |       0 |         0
+ 2025-H2  | invoices      |      6006 |         52 |       14 |     5917 |      23 |         0
+ 2025-H2  | bank_payments |      6355 |         64 |        6 |     6285 |       0 |         0
+(4 rows)
+
+--- Q2. What was rejected, and why?
+    source     |     reject_reason     | rejected_rows 
+---------------+-----------------------+---------------
+ bank_payments | Payee is not a vendor |            12
+ invoices      | Invalid date          |            13
+ invoices      | Invalid amount        |            10
+ invoices      | Unknown vendor        |             6
+(4 rows)
+
+--- Q3. How were payments matched to invoices?
+       match_method       | payments | pct_of_payments |   amount    
+--------------------------+----------+-----------------+-------------
+ Invoice number           |    11199 |           95.74 | 33907402.31
+ Vendor, amount, and date |      427 |            3.65 |  1251022.21
+ Unmatched                |       71 |            0.61 |   226605.74
+(3 rows)
+
+--- Q4. What is the payment status of every invoice?
+   payment_status    | invoices | pct_of_invoices |  invoiced   |    paid     
+---------------------+----------+-----------------+-------------+-------------
+ Paid in full        |    10869 |            89.5 | 33660720.29 | 33660720.29
+ Unpaid, not yet due |      741 |             6.1 |  2023629.68 |           0
+ Unpaid, overdue     |      186 |             1.5 |   550696.64 |           0
+ Short paid          |      144 |             1.2 |   409526.03 |   306608.26
+ Duplicate payment   |      115 |             0.9 |   463118.95 |   926237.90
+ Overpaid            |       87 |             0.7 |   225182.93 |   264858.07
+(6 rows)
+
+--- Q5. How much money can we recover, and from which error?
+    error_type     | invoices | recoverable | pct_of_total | running_total 
+-------------------+----------+-------------+--------------+---------------
+ Duplicate payment |      115 |   463118.95 |         64.0 |     463118.95
+ Duplicate invoice |       45 |   153873.14 |         21.2 |     616992.09
+ Billed over PO    |      138 |    67510.38 |          9.3 |     684502.47
+ Overpaid          |       87 |    39675.14 |          5.5 |     724177.61
+(4 rows)
+
+--- Q6. Are the errors concentrated in a few vendors?
+ vendor_rank |         vendor_name          | error_invoices | recoverable | cumulative_pct 
+-------------+------------------------------+----------------+-------------+----------------
+           1 | Northgate Janitorial, Co     |              1 |    43957.30 |            6.1
+           2 | Union Medical Supply, Corp   |             11 |    38823.62 |           11.4
+           3 | Falcon Security, Inc         |              2 |    35641.71 |           16.4
+           4 | Sterling Facilities, Inc     |              3 |    34293.18 |           21.1
+           5 | Northgate Office Supply, Inc |              2 |    31726.32 |           25.5
+           6 | Sterling Packaging, Corp     |              2 |    15797.48 |           27.7
+           7 | Prairie IT Services, Corp    |              3 |    14934.44 |           29.7
+           8 | Pioneer Janitorial, Inc      |              7 |    14749.37 |           31.7
+           9 | Evergreen Consulting, Inc    |              8 |    13059.34 |           33.6
+          10 | Pioneer Printing, LLC        |              1 |    12613.71 |           35.3
+          11 | Maple Facilities, Inc        |              6 |    11871.41 |           36.9
+          12 | Sterling Equipment, Inc      |              3 |    11655.40 |           38.5
+          13 | Cedar Freight, Corp          |              3 |    11507.66 |           40.1
+          14 | Horizon Printing, Co         |              1 |    11475.04 |           41.7
+          15 | Riverside Office Supply, Co  |              8 |    10101.39 |           43.1
+(15 rows)
+
+--- Q7. Which payment method produces the most duplicate payments?
+ method | paid_invoices | paid_twice | paid_twice_pct | recoverable 
+--------+---------------+------------+----------------+-------------
+ Check  |          2807 |         78 |           2.78 |   337127.36
+ ACH    |          7275 |         35 |           0.48 |   124943.56
+ Card   |          1133 |          2 |           0.18 |     1048.03
+(3 rows)
+
+--- Q8. How old are the unpaid, overdue invoices?
+ days_overdue | invoices | amount_owed 
+--------------+----------+-------------
+ 01-30 days   |       48 |   124508.88
+ 31-60 days   |       12 |    40565.46
+ 61-90 days   |       12 |    24105.69
+ Over 90 days |      114 |   361516.61
+(4 rows)
+
+--- Q9. Why do some payments have no invoice?
+             reason              | payments |  amount   
+---------------------------------+----------+-----------
+ No invoice on file              |       45 | 145695.67
+ Invoice was rejected in the ETL |       26 |  80910.07
+(2 rows)
+
+--- Q10. What false alarms did the ETL prevent?
+                           false_alarm                            | records |   amount   
+------------------------------------------------------------------+---------+------------
+ Bank rows exported twice, which look like double payments        |     119 |  338304.00
+ Payments with no invoice number, which make invoices look unpaid |     427 | 1251022.21
+ Installments, which look like more than one payment              |     296 | 1026114.49
+(3 rows)
+
