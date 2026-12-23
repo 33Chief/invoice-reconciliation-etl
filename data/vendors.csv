@@ -1,0 +1,301 @@
+vendor_id,vendor_name,terms_days
+V0001,"Prairie Office Supply, Inc",45
+V0002,"Liberty Facilities, Corp",30
+V0003,"Evergreen Janitorial, Inc",15
+V0004,"Harbor Freight, LLC",15
+V0005,"Pioneer Janitorial, Inc",45
+V0006,"Maple Electrical, Inc",30
+V0007,"Cedar Printing, LLC",30
+V0008,"Lakeview Janitorial, Inc",30
+V0009,"Harbor Security, Inc",30
+V0010,"Falcon Electrical, Corp",45
+V0011,"Riverside Electrical, Inc",15
+V0012,"Harbor Electrical, Corp",45
+V0013,"Pioneer Security, Co",30
+V0014,"Redwood Catering, Inc",15
+V0015,"Redwood Electrical, Co",30
+V0016,"Pioneer Packaging, LLC",30
+V0017,"Keystone Printing, Inc",30
+V0018,"Cedar Logistics, Co",15
+V0019,"Redwood Janitorial, LLC",30
+V0020,"Pioneer Office Supply, Co",15
+V0021,"Granite Printing, LLC",30
+V0022,"Riverside Freight, Inc",30
+V0023,"Pioneer Logistics, LLC",15
+V0024,"Evergreen IT Services, Co",15
+V0025,"Harbor Medical Supply, LLC",45
+V0026,"Riverside IT Services, Corp",30
+V0027,"Harbor IT Services, Corp",45
+V0028,"Granite IT Services, Co",30
+V0029,"Beacon Equipment, Corp",30
+V0030,"Union Office Supply, Co",30
+V0031,"Granite Equipment, Co",15
+V0032,"Granite Office Supply, Co",45
+V0033,"Sterling Janitorial, Corp",15
+V0034,"Northgate Facilities, Inc",45
+V0035,"Cedar Janitorial, LLC",30
+V0036,"Northgate Staffing, Corp",15
+V0037,"Lakeview Medical Supply, Inc",30
+V0038,"Cedar Electrical, Inc",30
+V0039,"Pioneer Facilities, Inc",45
+V0040,"Maple Medical Supply, Inc",15
+V0041,"Riverside Office Supply, Co",45
+V0042,"Horizon Security, Inc",30
+V0043,"Redwood IT Services, Inc",45
+V0044,"Sterling Medical Supply, Co",30
+V0045,"Atlas Equipment, Co",30
+V0046,"Beacon Security, Corp",30
+V0047,"Atlas Consulting, LLC",30
+V0048,"Riverside Consulting, LLC",30
+V0049,"Falcon Consulting, Co",45
+V0050,"Liberty Logistics, LLC",45
+V0051,"Maple Freight, Corp",30
+V0052,"Maple Staffing, LLC",15
+V0053,"Maple Catering, Inc",15
+V0054,"Prairie Equipment, LLC",30
+V0055,"Evergreen Electrical, Corp",15
+V0056,"Granite Facilities, Inc",30
+V0057,"Harbor Packaging, Inc",45
+V0058,"Beacon Catering, Corp",45
+V0059,"Horizon Medical Supply, Inc",45
+V0060,"Keystone Security, Corp",15
+V0061,"Keystone Staffing, Corp",15
+V0062,"Redwood Security, Inc",45
+V0063,"Liberty Catering, LLC",30
+V0064,"Lakeview Staffing, LLC",15
+V0065,"Maple IT Services, Corp",15
+V0066,"Falcon Security, Inc",15
+V0067,"Sterling Packaging, Corp",15
+V0068,"Harbor Printing, Co",15
+V0069,"Falcon Packaging, Corp",45
+V0070,"Keystone Consulting, Corp",30
+V0071,"Riverside Facilities, LLC",30
+V0072,"Pioneer Catering, LLC",30
+V0073,"Lakeview Equipment, Corp",15
+V0074,"Atlas Catering, Inc",30
+V0075,"Pioneer IT Services, Corp",30
+V0076,"Keystone Packaging, Inc",30
+V0077,"Atlas Electrical, Co",30
+V0078,"Summit Medical Supply, Corp",30
+V0079,"Prairie Staffing, LLC",30
+V0080,"Union Printing, LLC",15
+V0081,"Evergreen Office Supply, LLC",30
+V0082,"Beacon Janitorial, Co",30
+V0083,"Beacon Consulting, Co",15
+V0084,"Union Catering, Co",45
+V0085,"Evergreen Security, Co",30
+V0086,"Liberty Packaging, Inc",30
+V0087,"Atlas Logistics, Corp",30
+V0088,"Prairie Catering, Inc",45
+V0089,"Liberty Security, Corp",15
+V0090,"Sterling Facilities, Inc",15
+V0091,"Keystone Janitorial, LLC",30
+V0092,"Maple Logistics, Co",30
+V0093,"Evergreen Freight, LLC",15
+V0094,"Horizon Catering, Co",30
+V0095,"Harbor Facilities, Inc",30
+V0096,"Maple Printing, LLC",45
+V0097,"Granite Freight, Inc",30
+V0098,"Keystone Logistics, Corp",45
+V0099,"Horizon Staffing, LLC",30
+V0100,"Prairie Packaging, Corp",30
+V0101,"Harbor Logistics, Corp",30
+V0102,"Harbor Office Supply, LLC",30
+V0103,"Union Janitorial, Inc",30
+V0104,"Prairie Security, Inc",15
+V0105,"Liberty Electrical, Corp",45
+V0106,"Union Security, LLC",45
+V0107,"Horizon Facilities, Corp",30
+V0108,"Prairie Freight, Inc",15
+V0109,"Atlas Medical Supply, LLC",30
+V0110,"Granite Catering, LLC",30
+V0111,"Lakeview Printing, Co",15
+V0112,"Northgate IT Services, Co",15
+V0113,"Redwood Consulting, Corp",30
+V0114,"Liberty Equipment, Inc",15
+V0115,"Summit Packaging, Inc",45
+V0116,"Riverside Equipment, Corp",45
+V0117,"Northgate Office Supply, Inc",30
+V0118,"Pioneer Equipment, Inc",15
+V0119,"Sterling Staffing, Co",30
+V0120,"Union Staffing, LLC",30
+V0121,"Atlas Security, LLC",15
+V0122,"Evergreen Printing, LLC",30
+V0123,"Cedar Medical Supply, Corp",15
+V0124,"Atlas Freight, Co",45
+V0125,"Pioneer Printing, LLC",15
+V0126,"Horizon Freight, Inc",45
+V0127,"Northgate Consulting, Corp",15
+V0128,"Northgate Medical Supply, Co",15
+V0129,"Redwood Packaging, LLC",15
+V0130,"Horizon Printing, Co",30
+V0131,"Atlas Printing, LLC",30
+V0132,"Lakeview Consulting, Inc",30
+V0133,"Northgate Catering, Inc",45
+V0134,"Beacon Packaging, Co",45
+V0135,"Granite Consulting, LLC",45
+V0136,"Maple Security, Corp",15
+V0137,"Riverside Packaging, Inc",15
+V0138,"Prairie Logistics, Inc",30
+V0139,"Lakeview Security, Corp",30
+V0140,"Riverside Logistics, Inc",15
+V0141,"Northgate Logistics, Co",15
+V0142,"Northgate Janitorial, Co",30
+V0143,"Cedar Security, LLC",30
+V0144,"Atlas Office Supply, Co",30
+V0145,"Harbor Staffing, Corp",45
+V0146,"Cedar Office Supply, Co",45
+V0147,"Lakeview Logistics, LLC",30
+V0148,"Falcon Catering, Corp",15
+V0149,"Redwood Office Supply, Co",15
+V0150,"Summit Printing, Corp",45
+V0151,"Keystone Electrical, LLC",45
+V0152,"Horizon Janitorial, Corp",45
+V0153,"Granite Janitorial, Inc",30
+V0154,"Falcon IT Services, LLC",15
+V0155,"Summit Logistics, Inc",30
+V0156,"Union Medical Supply, Corp",30
+V0157,"Redwood Equipment, Corp",15
+V0158,"Beacon Logistics, Corp",30
+V0159,"Northgate Electrical, Co",45
+V0160,"Liberty Staffing, Co",15
+V0161,"Falcon Staffing, Inc",15
+V0162,"Atlas Packaging, Co",45
+V0163,"Summit Equipment, Co",30
+V0164,"Evergreen Consulting, Inc",45
+V0165,"Prairie Janitorial, Corp",45
+V0166,"Prairie IT Services, Corp",15
+V0167,"Prairie Facilities, Corp",15
+V0168,"Beacon Office Supply, Corp",30
+V0169,"Harbor Consulting, Co",15
+V0170,"Maple Equipment, Inc",15
+V0171,"Keystone Equipment, Corp",30
+V0172,"Evergreen Staffing, Corp",15
+V0173,"Union IT Services, Co",45
+V0174,"Summit IT Services, LLC",30
+V0175,"Beacon Printing, Co",30
+V0176,"Cedar Consulting, LLC",30
+V0177,"Evergreen Packaging, LLC",15
+V0178,"Summit Security, Corp",30
+V0179,"Lakeview Facilities, Inc",30
+V0180,"Horizon Logistics, Co",30
+V0181,"Summit Staffing, Inc",30
+V0182,"Beacon Facilities, Co",15
+V0183,"Summit Office Supply, Co",30
+V0184,"Maple Consulting, LLC",15
+V0185,"Redwood Medical Supply, Co",45
+V0186,"Maple Facilities, Inc",30
+V0187,"Summit Catering, Co",15
+V0188,"Evergreen Equipment, Inc",30
+V0189,"Liberty Printing, Co",45
+V0190,"Sterling Office Supply, Corp",30
+V0191,"Summit Freight, Corp",30
+V0192,"Falcon Office Supply, Corp",45
+V0193,"Riverside Staffing, Inc",30
+V0194,"Evergreen Facilities, Co",45
+V0195,"Riverside Medical Supply, LLC",30
+V0196,"Sterling Catering, Inc",15
+V0197,"Beacon Electrical, Inc",45
+V0198,"Union Facilities, Inc",45
+V0199,"Union Equipment, Corp",45
+V0200,"Riverside Janitorial, Co",30
+V0201,"Falcon Equipment, Inc",30
+V0202,"Keystone IT Services, LLC",30
+V0203,"Keystone Facilities, Corp",15
+V0204,"Horizon Electrical, Corp",30
+V0205,"Sterling Logistics, Corp",30
+V0206,"Granite Logistics, Inc",15
+V0207,"Beacon Staffing, Co",45
+V0208,"Pioneer Freight, Co",30
+V0209,"Union Logistics, Co",30
+V0210,"Atlas Janitorial, Corp",15
+V0211,"Lakeview Electrical, Co",30
+V0212,"Redwood Staffing, Corp",30
+V0213,"Prairie Medical Supply, Inc",15
+V0214,"Northgate Printing, Corp",30
+V0215,"Keystone Medical Supply, Co",45
+V0216,"Granite Staffing, Co",45
+V0217,"Summit Facilities, Corp",15
+V0218,"Riverside Printing, Inc",15
+V0219,"Atlas Facilities, Co",45
+V0220,"Keystone Catering, Co",15
+V0221,"Lakeview Freight, LLC",45
+V0222,"Horizon IT Services, Co",45
+V0223,"Sterling Equipment, Inc",15
+V0224,"Northgate Security, Inc",30
+V0225,"Sterling Printing, Inc",15
+V0226,"Summit Consulting, Co",15
+V0227,"Redwood Printing, LLC",15
+V0228,"Liberty Freight, Inc",30
+V0229,"Maple Office Supply, LLC",30
+V0230,"Atlas IT Services, Inc",30
+V0231,"Sterling Electrical, Co",15
+V0232,"Harbor Equipment, LLC",15
+V0233,"Granite Electrical, Corp",30
+V0234,"Prairie Electrical, Co",30
+V0235,"Prairie Printing, Inc",15
+V0236,"Union Consulting, LLC",30
+V0237,"Atlas Staffing, Co",30
+V0238,"Falcon Medical Supply, Corp",30
+V0239,"Maple Packaging, Co",30
+V0240,"Cedar Facilities, Inc",15
+V0241,"Cedar Staffing, Co",30
+V0242,"Sterling IT Services, LLC",15
+V0243,"Union Freight, Inc",45
+V0244,"Prairie Consulting, Co",15
+V0245,"Maple Janitorial, Corp",30
+V0246,"Harbor Janitorial, Co",30
+V0247,"Sterling Consulting, Inc",45
+V0248,"Beacon Medical Supply, LLC",30
+V0249,"Falcon Freight, Co",30
+V0250,"Cedar Packaging, Co",30
+V0251,"Evergreen Medical Supply, LLC",30
+V0252,"Lakeview Catering, LLC",30
+V0253,"Horizon Packaging, Co",30
+V0254,"Cedar Catering, Corp",30
+V0255,"Keystone Freight, Inc",45
+V0256,"Liberty Office Supply, Inc",30
+V0257,"Cedar Freight, Corp",15
+V0258,"Granite Packaging, Co",30
+V0259,"Horizon Equipment, Inc",45
+V0260,"Evergreen Catering, Co",15
+V0261,"Lakeview Packaging, Inc",45
+V0262,"Cedar Equipment, LLC",30
+V0263,"Riverside Security, LLC",30
+V0264,"Beacon IT Services, Co",15
+V0265,"Falcon Logistics, LLC",30
+V0266,"Cedar IT Services, Co",45
+V0267,"Granite Medical Supply, Corp",15
+V0268,"Redwood Logistics, LLC",30
+V0269,"Sterling Security, Corp",30
+V0270,"Union Packaging, Inc",45
+V0271,"Falcon Facilities, LLC",30
+V0272,"Redwood Facilities, Co",30
+V0273,"Liberty Janitorial, Corp",45
+V0274,"Riverside Catering, Inc",15
+V0275,"Lakeview IT Services, LLC",15
+V0276,"Liberty Medical Supply, Corp",15
+V0277,"Granite Security, Corp",45
+V0278,"Keystone Office Supply, LLC",30
+V0279,"Liberty IT Services, Co",30
+V0280,"Horizon Office Supply, Corp",45
+V0281,"Pioneer Electrical, LLC",15
+V0282,"Beacon Freight, Co",30
+V0283,"Liberty Consulting, Corp",45
+V0284,"Horizon Consulting, Inc",30
+V0285,"Northgate Equipment, Corp",45
+V0286,"Lakeview Office Supply, LLC",45
+V0287,"Sterling Freight, Inc",45
+V0288,"Northgate Freight, LLC",45
+V0289,"Northgate Packaging, LLC",45
+V0290,"Redwood Freight, LLC",15
+V0291,"Summit Janitorial, Corp",30
+V0292,"Falcon Janitorial, LLC",30
+V0293,"Pioneer Medical Supply, Corp",30
+V0294,"Pioneer Staffing, Corp",15
+V0295,"Union Electrical, Corp",30
+V0296,"Evergreen Logistics, Corp",30
+V0297,"Summit Electrical, LLC",15
+V0298,"Harbor Catering, LLC",30
+V0299,"Falcon Printing, LLC",45
+V0300,"Pioneer Consulting, Co",45
